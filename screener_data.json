@@ -1,232 +1,232 @@
 {
-  "updated": "2026-11-28 00:38 UTC",
+  "updated": "2026-12-05 00:01 UTC",
   "period_days": 130,
   "total_attempted": 276,
   "stocks_screened": 266,
   "skipped_count": 10,
   "top25": [
     {
-      "name": "Elon",
-      "ticker": "ELON.ST",
-      "price": 74.6,
-      "sma130": 31.48,
-      "rsl": 2.3698,
+      "name": "Yubico",
+      "ticker": "YUBICO.ST",
+      "price": 235.4,
+      "sma130": 103.19,
+      "rsl": 2.2812,
       "rank": 1,
       "prev_rank": 2
     },
     {
-      "name": "Yubico",
-      "ticker": "YUBICO.ST",
-      "price": 190.0,
-      "sma130": 97.82,
-      "rsl": 1.9424,
+      "name": "Elon",
+      "ticker": "ELON.ST",
+      "price": 64.0,
+      "sma130": 33.13,
+      "rsl": 1.9317,
       "rank": 2,
       "prev_rank": 1
     },
     {
       "name": "Bulten",
       "ticker": "BULTEN.ST",
-      "price": 92.0,
-      "sma130": 63.02,
-      "rsl": 1.4598,
+      "price": 98.3,
+      "sma130": 64.86,
+      "rsl": 1.5156,
       "rank": 3,
       "prev_rank": 3
     },
     {
       "name": "Ferronordic",
       "ticker": "FNM.ST",
-      "price": 117.0,
-      "sma130": 81.34,
-      "rsl": 1.4384,
+      "price": 121.0,
+      "sma130": 83.72,
+      "rsl": 1.4454,
       "rank": 4,
-      "prev_rank": 8
-    },
-    {
-      "name": "Egetis Therapeutics",
-      "ticker": "EGTX.ST",
-      "price": 11.14,
-      "sma130": 7.81,
-      "rsl": 1.4261,
-      "rank": 5,
       "prev_rank": 4
-    },
-    {
-      "name": "Pricer",
-      "ticker": "PRIC-B.ST",
-      "price": 5.71,
-      "sma130": 4.11,
-      "rsl": 1.3886,
-      "rank": 6,
-      "prev_rank": 5
     },
     {
       "name": "Bonesupport",
       "ticker": "BONEX.ST",
-      "price": 337.0,
-      "sma130": 243.27,
-      "rsl": 1.3853,
-      "rank": 7,
+      "price": 356.2,
+      "sma130": 248.17,
+      "rsl": 1.4353,
+      "rank": 5,
       "prev_rank": 7
-    },
-    {
-      "name": "Dedicare",
-      "ticker": "DEDI.ST",
-      "price": 75.6,
-      "sma130": 54.67,
-      "rsl": 1.383,
-      "rank": 8,
-      "prev_rank": 13
-    },
-    {
-      "name": "Arjo",
-      "ticker": "ARJO-B.ST",
-      "price": 37.42,
-      "sma130": 28.61,
-      "rsl": 1.3078,
-      "rank": 9,
-      "prev_rank": 12
-    },
-    {
-      "name": "Kabe",
-      "ticker": "KABE-B.ST",
-      "price": 288.0,
-      "sma130": 220.88,
-      "rsl": 1.3039,
-      "rank": 10,
-      "prev_rank": 20
-    },
-    {
-      "name": "Sectra",
-      "ticker": "SECT-B.ST",
-      "price": 382.8,
-      "sma130": 294.58,
-      "rsl": 1.2995,
-      "rank": 11,
-      "prev_rank": null
     },
     {
       "name": "BTS Group",
       "ticker": "BTS-B.ST",
-      "price": 261.0,
-      "sma130": 201.08,
-      "rsl": 1.298,
-      "rank": 12,
-      "prev_rank": 9
+      "price": 283.0,
+      "sma130": 204.34,
+      "rsl": 1.3849,
+      "rank": 6,
+      "prev_rank": 12
     },
     {
-      "name": "Camurus",
-      "ticker": "CAMX.ST",
-      "price": 798.5,
-      "sma130": 618.28,
-      "rsl": 1.2915,
-      "rank": 13,
-      "prev_rank": 23
-    },
-    {
-      "name": "Apotea",
-      "ticker": "APOTEA.ST",
-      "price": 105.0,
-      "sma130": 81.47,
-      "rsl": 1.2888,
-      "rank": 14,
-      "prev_rank": 16
-    },
-    {
-      "name": "Truecaller",
-      "ticker": "TRUE-B.ST",
-      "price": 25.4,
-      "sma130": 19.74,
-      "rsl": 1.2867,
-      "rank": 15,
+      "name": "Pricer",
+      "ticker": "PRIC-B.ST",
+      "price": 5.78,
+      "sma130": 4.19,
+      "rsl": 1.3797,
+      "rank": 7,
       "prev_rank": 6
     },
     {
-      "name": "Mips",
-      "ticker": "MIPS.ST",
-      "price": 467.2,
-      "sma130": 363.6,
-      "rsl": 1.2849,
-      "rank": 16,
-      "prev_rank": 18
+      "name": "Egetis Therapeutics",
+      "ticker": "EGTX.ST",
+      "price": 10.98,
+      "sma130": 8.01,
+      "rsl": 1.3712,
+      "rank": 8,
+      "prev_rank": 5
     },
     {
-      "name": "CellaVision",
-      "ticker": "CEVI.ST",
-      "price": 204.0,
-      "sma130": 159.72,
-      "rsl": 1.2772,
-      "rank": 17,
-      "prev_rank": 10
+      "name": "Sectra",
+      "ticker": "SECT-B.ST",
+      "price": 405.0,
+      "sma130": 299.3,
+      "rsl": 1.3532,
+      "rank": 9,
+      "prev_rank": 11
     },
     {
       "name": "Hansa Biopharma",
       "ticker": "HNSA.ST",
-      "price": 47.84,
-      "sma130": 37.56,
-      "rsl": 1.2737,
-      "rank": 18,
-      "prev_rank": 14
+      "price": 51.4,
+      "sma130": 38.2,
+      "rsl": 1.3455,
+      "rank": 10,
+      "prev_rank": 18
+    },
+    {
+      "name": "Dedicare",
+      "ticker": "DEDI.ST",
+      "price": 74.6,
+      "sma130": 55.94,
+      "rsl": 1.3335,
+      "rank": 11,
+      "prev_rank": 8
+    },
+    {
+      "name": "Camurus",
+      "ticker": "CAMX.ST",
+      "price": 830.0,
+      "sma130": 629.49,
+      "rsl": 1.3185,
+      "rank": 12,
+      "prev_rank": 13
+    },
+    {
+      "name": "SinterCast",
+      "ticker": "SINT.ST",
+      "price": 139.0,
+      "sma130": 106.34,
+      "rsl": 1.3072,
+      "rank": 13,
+      "prev_rank": null
+    },
+    {
+      "name": "CellaVision",
+      "ticker": "CEVI.ST",
+      "price": 212.0,
+      "sma130": 163.11,
+      "rsl": 1.2997,
+      "rank": 14,
+      "prev_rank": 17
     },
     {
       "name": "AcadeMedia",
       "ticker": "ACAD.ST",
-      "price": 130.6,
-      "sma130": 104.62,
-      "rsl": 1.2483,
-      "rank": 19,
-      "prev_rank": 25
+      "price": 134.8,
+      "sma130": 103.91,
+      "rsl": 1.2972,
+      "rank": 15,
+      "prev_rank": 19
     },
     {
-      "name": "Vimian Group",
-      "ticker": "VIMIAN.ST",
-      "price": 43.75,
-      "sma130": 35.08,
-      "rsl": 1.2472,
-      "rank": 20,
-      "prev_rank": 15
+      "name": "Elanders",
+      "ticker": "ELAN-B.ST",
+      "price": 66.6,
+      "sma130": 51.37,
+      "rsl": 1.2966,
+      "rank": 16,
+      "prev_rank": null
+    },
+    {
+      "name": "Apotea",
+      "ticker": "APOTEA.ST",
+      "price": 106.2,
+      "sma130": 82.72,
+      "rsl": 1.2838,
+      "rank": 17,
+      "prev_rank": 14
+    },
+    {
+      "name": "Arjo",
+      "ticker": "ARJO-B.ST",
+      "price": 37.34,
+      "sma130": 29.12,
+      "rsl": 1.2822,
+      "rank": 18,
+      "prev_rank": 9
     },
     {
       "name": "Embracer",
       "ticker": "EMBRAC-B.ST",
-      "price": 96.36,
-      "sma130": 77.44,
-      "rsl": 1.2443,
-      "rank": 21,
-      "prev_rank": 11
+      "price": 100.8,
+      "sma130": 78.66,
+      "rsl": 1.2815,
+      "rank": 19,
+      "prev_rank": 21
     },
     {
-      "name": "KnowIT",
-      "ticker": "KNOW.ST",
-      "price": 117.0,
-      "sma130": 94.94,
-      "rsl": 1.2324,
-      "rank": 22,
+      "name": "Kabe",
+      "ticker": "KABE-B.ST",
+      "price": 282.0,
+      "sma130": 224.82,
+      "rsl": 1.2543,
+      "rank": 20,
+      "prev_rank": 10
+    },
+    {
+      "name": "Mildef Group",
+      "ticker": "MILDEF.ST",
+      "price": 278.3,
+      "sma130": 221.88,
+      "rsl": 1.2543,
+      "rank": 21,
       "prev_rank": null
     },
     {
-      "name": "FM Mattsson",
-      "ticker": "FMM-B.ST",
-      "price": 119.5,
-      "sma130": 97.13,
-      "rsl": 1.2303,
+      "name": "Mips",
+      "ticker": "MIPS.ST",
+      "price": 466.2,
+      "sma130": 372.11,
+      "rsl": 1.2529,
+      "rank": 22,
+      "prev_rank": 16
+    },
+    {
+      "name": "Duroc",
+      "ticker": "DURC-B.ST",
+      "price": 23.5,
+      "sma130": 18.83,
+      "rsl": 1.2481,
       "rank": 23,
       "prev_rank": null
     },
     {
-      "name": "Byggmax",
-      "ticker": "BMAX.ST",
-      "price": 66.0,
-      "sma130": 53.95,
-      "rsl": 1.2234,
+      "name": "Truecaller",
+      "ticker": "TRUE-B.ST",
+      "price": 25.15,
+      "sma130": 20.2,
+      "rsl": 1.2451,
       "rank": 24,
-      "prev_rank": 21
+      "prev_rank": 15
     },
     {
-      "name": "Vitrolife",
-      "ticker": "VITR.ST",
-      "price": 117.5,
-      "sma130": 96.86,
-      "rsl": 1.2131,
+      "name": "KnowIT",
+      "ticker": "KNOW.ST",
+      "price": 119.2,
+      "sma130": 96.05,
+      "rsl": 1.241,
       "rank": 25,
       "prev_rank": 22
     }
@@ -289,8 +289,8 @@
     {
       "name": "Anoto",
       "ticker": "ANOT.ST",
-      "reason": "Insufficient history — needs 130 days, only 95 available",
-      "days_available": 95
+      "reason": "Insufficient history — needs 130 days, only 100 available",
+      "days_available": 100
     }
   ]
 }
